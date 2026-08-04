@@ -1,0 +1,337 @@
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Jost',sans-serif;color:var(--color-text-primary);background:var(--color-background-tertiary)}
+.gold{color:#B8860B}
+.gold-bg{background:linear-gradient(135deg,#C9A84C,#F0D080,#B8860B)}
+.site-wrap{max-width:680px;margin:0 auto}
+
+/* NAV */
+.nav{background:var(--color-background-primary);border-bottom:0.5px solid var(--color-border-tertiary);padding:12px 20px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100}
+.nav-logo{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:600;letter-spacing:2px}
+.nav-logo span{color:#B8860B}
+.nav-links{display:flex;gap:20px}
+.nav-links a{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--color-text-secondary);text-decoration:none;font-weight:500;cursor:pointer;transition:color .2s}
+.nav-links a:hover{color:#B8860B}
+.nav-cta{background:#1a1a1a;color:#F0D080;font-size:11px;letter-spacing:1.5px;padding:8px 16px;border:none;font-family:'Jost';font-weight:500;text-transform:uppercase;cursor:pointer}
+
+/* PAGE LABELS */
+.page-label{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#B8860B;font-weight:500;margin-bottom:8px}
+
+/* HERO */
+.hero{background:#0d0d0d;padding:60px 24px 40px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-80px;right:-60px;width:300px;height:300px;border-radius:50%;border:1px solid rgba(184,134,11,0.15)}
+.hero::after{content:'';position:absolute;top:-40px;right:-20px;width:200px;height:200px;border-radius:50%;border:1px solid rgba(184,134,11,0.1)}
+.hero-tag{display:inline-block;font-size:10px;letter-spacing:3px;color:#B8860B;text-transform:uppercase;border:0.5px solid rgba(184,134,11,0.4);padding:5px 14px;margin-bottom:24px}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:52px;font-weight:300;color:#F5F0E8;line-height:1.05;margin-bottom:8px}
+.hero h1 em{font-style:italic;color:#C9A84C}
+.hero-titles{margin:20px 0;border-left:1px solid rgba(184,134,11,0.4);padding-left:16px}
+.hero-titles p{font-size:12px;letter-spacing:0.5px;color:rgba(245,240,232,0.6);line-height:2;font-weight:300}
+.hero-titles p strong{color:#C9A84C;font-weight:500}
+.hero-stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:rgba(184,134,11,0.2);margin-top:32px}
+.stat{background:#0d0d0d;padding:16px;text-align:center}
+.stat-num{font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;color:#C9A84C;line-height:1}
+.stat-label{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(245,240,232,0.4);margin-top:4px}
+.hero-ctas{display:flex;gap:12px;margin-top:28px}
+.btn-primary{background:#C9A84C;color:#0d0d0d;font-family:'Jost';font-size:11px;letter-spacing:2px;text-transform:uppercase;padding:12px 24px;border:none;cursor:pointer;font-weight:600}
+.btn-outline{background:transparent;color:#C9A84C;font-family:'Jost';font-size:11px;letter-spacing:2px;text-transform:uppercase;padding:12px 24px;border:0.5px solid rgba(201,168,76,0.5);cursor:pointer;font-weight:500}
+
+/* MARQUEE */
+.marquee-bar{background:#B8860B;padding:10px 0;overflow:hidden;white-space:nowrap}
+.marquee-inner{display:inline-block;animation:marquee 20s linear infinite}
+.marquee-inner span{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#0d0d0d;font-weight:600;margin:0 32px}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* SECTION BASE */
+.section{padding:48px 24px}
+.section-alt{background:var(--color-background-secondary)}
+.section-title{font-family:'Cormorant Garamond',serif;font-size:38px;font-weight:300;line-height:1.1;margin-bottom:6px}
+.section-subtitle{font-size:13px;color:var(--color-text-secondary);line-height:1.7;max-width:500px}
+
+/* ABOUT GRID */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:28px}
+.about-card{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);padding:20px}
+.about-card-icon{width:32px;height:32px;background:#F5F0E8;display:flex;align-items:center;justify-content:center;margin-bottom:14px;font-size:14px}
+.about-card h4{font-size:13px;font-weight:600;letter-spacing:0.5px;margin-bottom:8px}
+.about-card p{font-size:12px;color:var(--color-text-secondary);line-height:1.7}
+
+/* PILLARS */
+.pillars{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:var(--color-border-tertiary);margin-top:28px}
+.pillar{background:var(--color-background-primary);padding:20px 16px}
+.pillar-num{font-family:'Cormorant Garamond',serif;font-size:28px;color:#B8860B;font-weight:300;margin-bottom:8px}
+.pillar h4{font-size:12px;font-weight:600;letter-spacing:0.5px;margin-bottom:6px;text-transform:uppercase}
+.pillar p{font-size:11px;color:var(--color-text-secondary);line-height:1.6}
+
+/* VENTURES */
+.venture-list{margin-top:28px;display:flex;flex-direction:column;gap:0}
+.venture{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px;padding:20px 0;border-bottom:0.5px solid var(--color-border-tertiary)}
+.venture:last-child{border-bottom:none}
+.v-abbr{width:44px;height:44px;background:#0d0d0d;display:flex;align-items:center;justify-content:center;font-size:10px;letter-spacing:1px;color:#C9A84C;font-weight:600;flex-shrink:0}
+.v-name{font-size:14px;font-weight:500}
+.v-desc{font-size:12px;color:var(--color-text-secondary);margin-top:2px;line-height:1.5}
+.v-tag{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#B8860B;border:0.5px solid rgba(184,134,11,0.35);padding:4px 10px;white-space:nowrap;flex-shrink:0}
+
+/* AWARDS */
+.awards-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.award{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);padding:16px;position:relative;overflow:hidden}
+.award::before{content:'';position:absolute;top:0;left:0;width:2px;height:100%;background:#B8860B}
+.award-title{font-size:13px;font-weight:600;margin-bottom:4px}
+.award-org{font-size:11px;color:var(--color-text-secondary);letter-spacing:0.5px}
+
+/* FOCUS AREAS */
+.focus-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.focus{display:flex;gap:12px;align-items:flex-start;background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);padding:16px}
+.focus-dot{width:8px;height:8px;background:#B8860B;flex-shrink:0;margin-top:4px}
+.focus h4{font-size:12px;font-weight:600;letter-spacing:0.3px;margin-bottom:4px}
+.focus p{font-size:11px;color:var(--color-text-secondary);line-height:1.5}
+
+/* MISSION BANNER */
+.mission-banner{background:#0d0d0d;padding:48px 24px;text-align:center;position:relative;overflow:hidden}
+.mission-banner::before{content:'"';position:absolute;top:-10px;left:16px;font-family:'Cormorant Garamond',serif;font-size:180px;color:rgba(184,134,11,0.08);font-weight:600;line-height:1}
+.mission-banner p{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:300;font-style:italic;color:#F5F0E8;line-height:1.5;max-width:520px;margin:0 auto 20px;position:relative;z-index:1}
+.mission-banner span{font-size:11px;letter-spacing:2px;color:#B8860B;text-transform:uppercase}
+
+/* SPEAKING */
+.topics-list{margin-top:28px;display:flex;flex-direction:column;gap:0}
+.topic{padding:16px 0;border-bottom:0.5px solid var(--color-border-tertiary);display:flex;align-items:center;gap:16px}
+.topic:last-child{border-bottom:none}
+.topic-idx{font-family:'Cormorant Garamond',serif;font-size:20px;color:rgba(184,134,11,0.4);font-weight:300;width:28px;flex-shrink:0}
+.topic h4{font-size:13px;font-weight:500}
+.topic p{font-size:12px;color:var(--color-text-secondary);line-height:1.5;margin-top:2px}
+
+/* GLOBAL */
+.globe-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:28px}
+.country{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);padding:14px 12px;text-align:center}
+.country-flag{font-size:20px;display:block;margin-bottom:6px}
+.country-name{font-size:11px;font-weight:600;letter-spacing:0.5px}
+.country-role{font-size:10px;color:var(--color-text-secondary);margin-top:2px}
+
+/* CTA */
+.cta-section{background:#0d0d0d;padding:48px 24px;text-align:center}
+.cta-section h2{font-family:'Cormorant Garamond',serif;font-size:40px;font-weight:300;color:#F5F0E8;margin-bottom:8px}
+.cta-section h2 em{font-style:italic;color:#C9A84C}
+.cta-section p{font-size:13px;color:rgba(245,240,232,0.5);margin-bottom:28px;max-width:380px;margin-left:auto;margin-right:auto}
+.cta-buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.contact-info{margin-top:32px;display:flex;gap:24px;justify-content:center;flex-wrap:wrap}
+.contact-item{font-size:11px;letter-spacing:0.5px;color:rgba(245,240,232,0.4)}
+.contact-item a{color:#C9A84C;text-decoration:none}
+
+/* FOOTER */
+.footer{background:#080808;padding:20px 24px;display:flex;align-items:center;justify-content:space-between}
+.footer-logo{font-family:'Cormorant Garamond',serif;font-size:15px;color:rgba(245,240,232,0.4);letter-spacing:2px}
+.footer-logo span{color:#B8860B}
+.footer-copy{font-size:10px;letter-spacing:1px;color:rgba(245,240,232,0.2);text-transform:uppercase}
+
+/* PAGE TABS */
+.page-tabs{background:var(--color-background-secondary);border-bottom:0.5px solid var(--color-border-tertiary);padding:0 24px;display:flex;gap:0;overflow-x:auto}
+.page-tab{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;padding:14px 16px;color:var(--color-text-secondary);cursor:pointer;border-bottom:2px solid transparent;white-space:nowrap;font-weight:500;transition:color .2s}
+.page-tab.active{color:#B8860B;border-bottom-color:#B8860B}
+.page-tab:hover{color:var(--color-text-primary)}
+
+/* SECTION DIVIDER */
+.divider{display:flex;align-items:center;gap:12px;margin-bottom:24px}
+.divider-line{flex:1;height:0.5px;background:var(--color-border-tertiary)}
+.divider-diamond{width:6px;height:6px;background:#B8860B;transform:rotate(45deg);flex-shrink:0}
+</style>
+
+<div class="site-wrap">
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-logo">LILIAN <span>ATHO</span></div>
+  <div class="nav-links">
+    <a>About</a>
+    <a>Ventures</a>
+    <a>Speaking</a>
+    <a>Impact</a>
+  </div>
+  <button class="nav-cta">Connect</button>
+</nav>
+
+<!-- PAGE TABS -->
+<div class="page-tabs">
+  <div class="page-tab active">Personal Brand</div>
+  <div class="page-tab">RTG Global</div>
+  <div class="page-tab">WITA</div>
+  <div class="page-tab">Speaking</div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-tag">President · CEO · Founder · Advocate</div>
+  <h1>Lilian<br><em>Atho</em></h1>
+  <div class="hero-titles">
+    <p><strong>Founder & CEO</strong> — Real Time Group Global (RTG)</p>
+    <p><strong>President & Founder</strong> — Women in Tourism Africa (WITA)</p>
+    <p><strong>Executive Board Member</strong> — Female Founders Initiative Global (FFIG)</p>
+  </div>
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-num">18+</div><div class="stat-label">Years</div></div>
+    <div class="stat"><div class="stat-num">6</div><div class="stat-label">Markets</div></div>
+    <div class="stat"><div class="stat-num">3</div><div class="stat-label">Orgs Led</div></div>
+  </div>
+  <div class="hero-ctas">
+    <button class="btn-primary">Book a Speaking Engagement</button>
+    <button class="btn-outline">View RTG Global</button>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-bar">
+  <div class="marquee-inner">
+    <span>Women's Economic Empowerment</span><span>Tourism Investment</span><span>Trade & Market Expansion</span><span>Cross-Border Business</span><span>Capacity Building</span><span>Purpose-Driven Leadership</span>
+    <span>Women's Economic Empowerment</span><span>Tourism Investment</span><span>Trade & Market Expansion</span><span>Cross-Border Business</span><span>Capacity Building</span><span>Purpose-Driven Leadership</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="section">
+  <div class="page-label">Professional Profile</div>
+  <div class="divider"><div class="divider-line"></div><div class="divider-diamond"></div><div class="divider-line"></div></div>
+  <h2 class="section-title">Vision Into<br><em style="font-family:'Cormorant Garamond',serif;font-style:italic">Enterprise</em></h2>
+  <p class="section-subtitle" style="margin-top:12px">A globally respected business leader and strategist, Lilian has spent 18+ years building ecosystems where people, purpose, and performance align across Africa and international markets.</p>
+  <div class="about-grid">
+    <div class="about-card">
+      <div class="about-card-icon">✦</div>
+      <h4>Multinational CEO</h4>
+      <p>Founder of RTG, operating across Kenya, UAE, South Africa, China, USA, and the Cayman Islands — enabling cross-border partnerships and scalable global impact since 2006.</p>
+    </div>
+    <div class="about-card">
+      <div class="about-card-icon">◈</div>
+      <h4>Continental Advocate</h4>
+      <p>President of WITA — a high-impact platform advancing women's leadership, investment participation, and financial inclusion across Africa's tourism value chain.</p>
+    </div>
+    <div class="about-card">
+      <div class="about-card-icon">◆</div>
+      <h4>Strategic Advisor</h4>
+      <p>Designs tailored investment, expansion, and capacity-building solutions for governments, corporations, institutions, and emerging enterprises worldwide.</p>
+    </div>
+    <div class="about-card">
+      <div class="about-card-icon">◉</div>
+      <h4>Board Leader</h4>
+      <p>Executive Board Member for African Affairs at FFIG — championing women-led participation across tourism, trade, and enterprise value chains globally.</p>
+    </div>
+  </div>
+</section>
+
+<!-- VENTURES -->
+<section class="section section-alt">
+  <div class="page-label">Leadership Roles</div>
+  <div class="divider"><div class="divider-line"></div><div class="divider-diamond"></div><div class="divider-line"></div></div>
+  <h2 class="section-title">Three Pillars of<br><em style="font-family:'Cormorant Garamond',serif;font-style:italic">Impact</em></h2>
+  <div class="venture-list">
+    <div class="venture">
+      <div class="v-abbr">RTG</div>
+      <div>
+        <div class="v-name">Real Time Group Global</div>
+        <div class="v-desc">Multinational enterprise driving growth across trade, tourism, enterprise development, global mobility, and corporate capacity-building across 6 global markets.</div>
+      </div>
+      <div class="v-tag">Founder & CEO</div>
+    </div>
+    <div class="venture">
+      <div class="v-abbr">WITA</div>
+      <div>
+        <div class="v-name">Women in Tourism Africa</div>
+        <div class="v-desc">Continental platform advancing women's leadership, investment participation, and financial inclusion across Africa's entire tourism value chain.</div>
+      </div>
+      <div class="v-tag">President</div>
+    </div>
+    <div class="venture">
+      <div class="v-abbr">FFIG</div>
+      <div>
+        <div class="v-name">Female Founders Initiative Global</div>
+        <div class="v-desc">Global network supporting female founders with resources, mentorship, and investment access — representing African affairs at executive board level.</div>
+      </div>
+      <div class="v-tag">Board Member</div>
+    </div>
+  </div>
+</section>
+
+<!-- CORE FOCUS -->
+<section class="section">
+  <div class="page-label">Core Focus Areas</div>
+  <div class="divider"><div class="divider-line"></div><div class="divider-diamond"></div><div class="divider-line"></div></div>
+  <h2 class="section-title">Where She<br><em style="font-family:'Cormorant Garamond',serif;font-style:italic">Creates Change</em></h2>
+  <div class="focus-grid">
+    <div class="focus"><div class="focus-dot"></div><div><h4>Women's Economic Empowerment</h4><p>Financial inclusion and leadership development for women across Africa</p></div></div>
+    <div class="focus"><div class="focus-dot"></div><div><h4>Tourism Development & Policy</h4><p>Investment facilitation and policy engagement across the continent</p></div></div>
+    <div class="focus"><div class="focus-dot"></div><div><h4>Trade & Market Expansion</h4><p>Enterprise growth strategies and new market entry support</p></div></div>
+    <div class="focus"><div class="focus-dot"></div><div><h4>Cross-Border Business</h4><p>Global mobility solutions and international business facilitation</p></div></div>
+    <div class="focus"><div class="focus-dot"></div><div><h4>Public–Private Partnerships</h4><p>Bridging government, institutions, and the private sector</p></div></div>
+    <div class="focus"><div class="focus-dot"></div><div><h4>Capacity Building</h4><p>Leadership programs and organizational development at scale</p></div></div>
+  </div>
+</section>
+
+<!-- MISSION BANNER -->
+<div class="mission-banner">
+  <p>"To advance inclusive, sustainable economic ecosystems where women and youth are empowered to lead, invest, and thrive across Africa and global markets."</p>
+  <span>Personal Mission</span>
+</div>
+
+<!-- GLOBAL PRESENCE -->
+<section class="section section-alt">
+  <div class="page-label">Global Footprint</div>
+  <div class="divider"><div class="divider-line"></div><div class="divider-diamond"></div><div class="divider-line"></div></div>
+  <h2 class="section-title">Operating Across<br><em style="font-family:'Cormorant Garamond',serif;font-style:italic">6 Markets</em></h2>
+  <div class="globe-grid">
+    <div class="country"><span class="country-flag">🇰🇪</span><div class="country-name">Kenya</div><div class="country-role">Headquarters</div></div>
+    <div class="country"><span class="country-flag">🇦🇪</span><div class="country-name">UAE</div><div class="country-role">Regional Hub</div></div>
+    <div class="country"><span class="country-flag">🇿🇦</span><div class="country-name">South Africa</div><div class="country-role">Operations</div></div>
+    <div class="country"><span class="country-flag">🇨🇳</span><div class="country-name">China</div><div class="country-role">Trade Partners</div></div>
+    <div class="country"><span class="country-flag">🇺🇸</span><div class="country-name">United States</div><div class="country-role">Operations</div></div>
+    <div class="country"><span class="country-flag">🇰🇾</span><div class="country-name">Cayman Islands</div><div class="country-role">Financial Hub</div></div>
+  </div>
+</section>
+
+<!-- SPEAKING -->
+<section class="section">
+  <div class="page-label">Thought Leadership</div>
+  <div class="divider"><div class="divider-line"></div><div class="divider-diamond"></div><div class="divider-line"></div></div>
+  <h2 class="section-title">Signature<br><em style="font-family:'Cormorant Garamond',serif;font-style:italic">Speaking Themes</em></h2>
+  <div class="topics-list">
+    <div class="topic"><div class="topic-idx">01</div><div><h4>Women as Drivers of Economic Growth in Africa</h4><p>Making the case for female-led enterprise as the continent's most powerful growth lever</p></div></div>
+    <div class="topic"><div class="topic-idx">02</div><div><h4>Tourism as a Catalyst for Inclusive Development</h4><p>How sustainable tourism investment can reshape livelihoods and national economies</p></div></div>
+    <div class="topic"><div class="topic-idx">03</div><div><h4>Building Investment-Ready Enterprises</h4><p>Frameworks for scaling businesses that attract institutional and international capital</p></div></div>
+    <div class="topic"><div class="topic-idx">04</div><div><h4>Cross-Border Trade and Global Market Expansion</h4><p>Navigating regulatory environments, partnerships, and international market entry</p></div></div>
+    <div class="topic"><div class="topic-idx">05</div><div><h4>Purpose-Driven Leadership in Emerging Markets</h4><p>Leading with values, vision, and accountability in high-growth, high-stakes environments</p></div></div>
+  </div>
+</section>
+
+<!-- AWARDS -->
+<section class="section section-alt">
+  <div class="page-label">Awards & Recognition</div>
+  <div class="divider"><div class="divider-line"></div><div class="divider-diamond"></div><div class="divider-line"></div></div>
+  <h2 class="section-title">Recognised<br><em style="font-family:'Cormorant Garamond',serif;font-style:italic">Excellence</em></h2>
+  <div class="awards-grid">
+    <div class="award"><div class="award-title">InspireHer Speaker Award</div><div class="award-org">WYN Global Congress</div></div>
+    <div class="award"><div class="award-title">CEO of the Year</div><div class="award-org">Female Founders Initiative</div></div>
+    <div class="award"><div class="award-title">Top 50 Under 50 CEOs</div><div class="award-org">SHEO Leadership Bootcamp</div></div>
+    <div class="award"><div class="award-title">60 Women of Influence</div><div class="award-org">eMpower & African Union</div></div>
+    <div class="award"><div class="award-title">MEA Markets UAE Award</div><div class="award-org">Middle East & Africa Markets</div></div>
+    <div class="award"><div class="award-title">Certified Speaker</div><div class="award-org">Women Leadership Program Congress</div></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <h2>Let's Build<br><em>Something Bold</em></h2>
+  <p>Whether you're looking for a keynote speaker, strategic advisor, or collaborative partner — Lilian is ready.</p>
+  <div class="cta-buttons">
+    <button class="btn-primary">Book a Speaking Engagement</button>
+    <button class="btn-outline">Partnership Enquiry</button>
+  </div>
+  <div class="contact-info">
+    <div class="contact-item"><a href="mailto:info@realtimegroup.co.ke">info@realtimegroup.co.ke</a></div>
+    <div class="contact-item"><a href="https://realtimegroup.co.ke">realtimegroup.co.ke</a></div>
+    <div class="contact-item"><a href="https://www.linkedin.com/in/lilianatho">LinkedIn</a></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-logo">LILIAN <span>ATHO</span></div>
+  <div class="footer-copy">© 2026 Real Time Group Global</div>
+</footer>
+
+</div>
