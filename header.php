@@ -11,10 +11,12 @@
 
 <header class="site-header">
     <div class="container header-inner">
-
-        <a class="site-logo" href="<?php echo esc_url(home_url('/')); ?>">
-            LILIAN <span>ATHO</span>
-        </a>
+        <div class="header-left">
+            <a class="site-logo" href="<?php echo esc_url(home_url('/')); ?>">
+                <span class="logo-text">LILIAN</span>
+                <span class="logo-accent">ATHO</span>
+            </a>
+        </div>
 
         <button
             class="menu-toggle"
@@ -52,10 +54,15 @@
                 <?php
             }
             ?>
-
-            <a class="nav-cta" href="#contact">Connect</a>
         </nav>
 
+        <div class="header-right">
+            <a class="phone-link" href="tel:+254204404243">
+                <span class="phone-icon">📞</span>
+                +254 204 404 243
+            </a>
+            <a class="nav-cta" href="#contact">Get In Touch</a>
+        </div>
     </div>
 </header>
 

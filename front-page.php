@@ -3,77 +3,25 @@ get_header();
 ?>
 
 <section class="hero">
+    <div class="hero-background"></div>
+    <div class="hero-overlay"></div>
+    
     <div class="container hero-inner">
-
         <div class="hero-content">
-            <div class="hero-tag">
-                President · CEO · Founder · Advocate
-            </div>
-
-            <h1>
-                Lilian <em>Atho</em>
+            <h1 class="hero-title">
+                Your Global Bridge to Solutions That Work
             </h1>
 
-            <div class="hero-titles">
-                <p>
-                    <strong>Founder & CEO</strong>
-                    — Real Time Group Global
-                </p>
+            <p class="hero-description">
+                We are a conglomerate of service-driven companies committed to delivering high-quality, convenient, efficient, and value-for-money solutions to our clients.
+            </p>
 
-                <p>
-                    <strong>President & Founder</strong>
-                    — Women in Tourism Africa
-                </p>
-
-                <p>
-                    <strong>Executive Board Member</strong>
-                    — Female Founders Initiative Global
-                </p>
-            </div>
-
-            <div class="hero-stats">
-                <div class="stat">
-                    <div class="stat-number">18+</div>
-                    <div class="stat-label">Years</div>
-                </div>
-
-                <div class="stat">
-                    <div class="stat-number">6</div>
-                    <div class="stat-label">Markets</div>
-                </div>
-
-                <div class="stat">
-                    <div class="stat-number">3</div>
-                    <div class="stat-label">Organisations</div>
-                </div>
-            </div>
-
-            <div class="hero-actions">
+            <div class="hero-cta">
                 <a class="button button-primary" href="#contact">
-                    Book a Speaking Engagement
-                </a>
-
-                <a class="button button-outline" href="#ventures">
-                    View RTG Global
+                    Get Started
                 </a>
             </div>
         </div>
-
-        <div class="hero-portrait">
-            <div class="hero-portrait-frame">
-                <img
-                    src="https://realtimegroup.co.ke/wp-content/uploads/2026/03/rtg-ceo-600x732.jpg"
-                    alt="Lilian Atho, President and Founder of Women in Tourism Africa"
-                    width="600"
-                    height="732"
-                    fetchpriority="high"
-                    loading="eager"
-                    decoding="sync"
-                >
-            </div>
-            <p>Purpose-driven leadership<br><span>Across Africa &amp; global markets</span></p>
-        </div>
-
     </div>
 </section>
 
